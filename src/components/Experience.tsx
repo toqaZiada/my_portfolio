@@ -7,6 +7,8 @@ import { cn } from "@/lib/cn";
 
 export default function Experience() {
   const items = experience.filter((e) => SHOW_PLACEHOLDERS || !e.placeholder);
+  if (items.length === 0) return null;
+
   return (
     <Section id="experience" eyebrow="Experience" title="Training & practical experience">
       <ol className="relative ml-3 border-l border-white/10">
