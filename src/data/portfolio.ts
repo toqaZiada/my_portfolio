@@ -1,15 +1,14 @@
-/**
+/*
  * PORTFOLIO CONTENT
- * -------------------------------------------------------------
+ * -----------------
  * Edit this file to update the site. No component changes needed.
  *
- * Entries with `placeholder: true` are shown as dashed "add yours"
- * cards so you can see where content is missing. Before sharing
+ * Entries with `placeholder: true` are shown as dashed "add yours" cards so you can see where content is missing. Before sharing
  * with recruiters, either fill them in or set SHOW_PLACEHOLDERS
  * to false to hide every remaining placeholder.
  */
 
-export const SHOW_PLACEHOLDERS = true;
+export const SHOW_PLACEHOLDERS = false;
 
 export const site = {
   // TODO: replace with your real domain after deploying on Vercel
@@ -143,7 +142,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Development Tools & Frameworks",
     icon: "wrench",
-    skills: ["Git & GitHub", "Jupyter", "Streamlit", ".NET / WinForms", "HTML", "CSS"],
+    skills: ["Git & GitHub", "Jupyter", "Streamlit", " .NET / WinForms", "HTML", "CSS"],
   },
 ];
 
@@ -173,7 +172,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     role: "Instructor",
-    org: "Udacity · Digital Egypt Cubs Initiative (DECI)",
+    org: "Udacity × Digital Egypt Cubs Initiative (DECI)",
     period: "Aug 2024",
     type: "Teaching",
     points: [
@@ -190,14 +189,6 @@ export const experience: ExperienceItem[] = [
       "Engaged event attendees, explained product benefits and promoted brand awareness.",
       "Helped manage event flow for a positive customer experience.",
     ],
-  },
-  {
-    role: "Your next AI / Data Science internship",
-    org: "Company name",
-    period: "Dates",
-    type: "Internship",
-    points: ["Describe what you built, the tools you used and the measurable impact."],
-    placeholder: true,
   },
 ];
 
@@ -219,30 +210,6 @@ export const certifications: CertItem[] = [
     detail: "120 hours · final score 98%",
     kind: "certificate",
     // TODO: add a link to your certificate if it's online
-  },
-  {
-    title: "Add a course or certificate",
-    issuer: "Issuer (e.g. Coursera, DeepLearning.AI, Kaggle)",
-    date: "Date",
-    detail: "Credential link or short description",
-    kind: "course",
-    placeholder: true,
-  },
-  {
-    title: "Add a competition or hackathon",
-    issuer: "Organiser",
-    date: "Date",
-    detail: "Rank / result",
-    kind: "competition",
-    placeholder: true,
-  },
-  {
-    title: "Add an award or achievement",
-    issuer: "Organisation",
-    date: "Date",
-    detail: "What you achieved",
-    kind: "achievement",
-    placeholder: true,
   },
 ];
 
